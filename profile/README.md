@@ -1,12 +1,21 @@
-## Hi there 👋
+# KAZREN
 
-<!--
+Maison de prêt-à-porter. Architecture e-commerce headless sur Cloudflare.
 
-**Here are some ideas to get you started:**
+**Site** — [kazren.com](https://kazren.com)
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+## Plateforme
+
+| Domaine | Rôle |
+|---------|------|
+| [kazren.com](https://github.com/KAZREN-COM/kazren.com) | Vitrine — marque, collections, campagnes |
+| [store.kazren.com](https://github.com/KAZREN-COM/store.kazren.com) | Boutique — produits, panier, checkout |
+| [customer.kazren.com](https://github.com/KAZREN-COM/customer.kazren.com) | Espace client — compte, commandes, favoris |
+| [admin.kazren.com](https://github.com/KAZREN-COM/admin.kazren.com) | Administration — stocks, commandes, stats |
+| [api.kazren.com](https://github.com/KAZREN-COM/api.kazren.com) | API centrale — auth, métier, médias |
+
+## Stack
+
+React · Vite · TypeScript · Hono · Cloudflare Workers & Pages · R2 · Supabase (Postgres + Auth)
+
+Une API, quatre fronts indépendants, une seule source de vérité métier.
